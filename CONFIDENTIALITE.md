@@ -1,6 +1,6 @@
 # Confidentialité
 
-Document de présentation du fonctionnement de la version 1.4.0, mis à jour le 24 octobre 2026.
+Document de présentation du fonctionnement de la version 1.5.0, mis à jour le 4 novembre 2026.
 
 ## Sur le téléphone
 

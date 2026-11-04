@@ -1,5 +1,21 @@
 # Nouveautés
 
+## 1.5.0 — 4 novembre 2026
+
+Nouvelle présentation, plus simple et plus claire, avec chaque information à un seul endroit.
+
+- **Accueil** : une carte par dossier en cours, avec une barre de progression et trois lignes à symbole : la date utile (avec le compte à rebours d’un rendez-vous), le temps écoulé depuis le dépôt et ce que l’administration vous demande. Une pastille « Nouveau » signale un statut qui a changé.
+- **Fiche d’un dossier sur une seule page** : le parcours complet, chaque étape avec son symbole, sa date, son origine (ANEF, message ou appli) et le temps passé ; touchez une étape pour ses détails. Puis les messages et documents, les délais et les informations du dossier, repliées.
+- **Messages** groupés par mois ; détail d’un message plus lisible, avec ses actions regroupées.
+- **Mes rappels** : le rendez-vous en carte claire, la préparation de l’entretien repliée.
+- **Profil** : votre titre de séjour en premier, avec sa date de fin.
+- **Réglages** sur une seule page : langue, thème, taille du texte et suivi automatique se règlent directement.
+- **En-têtes sur une ligne**, avec une flèche de retour. Moins de texte partout ; l’aide reprend les explications détaillées.
+
+Version Android : code **15**, identifiant **fr.monparcours.anef**. Android 10 et suivants. Même signature que les versions précédentes. Vos données, rappels et réglages sont conservés ; les anciennes notifications ouvrent toujours la bonne page.
+
+Tests : 103 tests unitaires sans échec, dont toutes les pages vérifiées en français, anglais et arabe, avec le texte au maximum et sur petit écran ; 30 tests Android sans échec sous Android 17, en texte normal et au maximum.
+
 ## 1.4.0 — 24 octobre 2026
 
 - **Accueil et Mes dossiers réunis** : tous vos dossiers en cours sont sur l’accueil. Les dossiers terminés sont repliés en dessous, avec l’avertissement si une rubrique ANEF n’a pas pu être lue.

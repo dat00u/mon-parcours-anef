@@ -6,7 +6,7 @@ Une application Android gratuite et sans publicité pour retrouver les informati
 
 **Application indépendante, sans affiliation au ministère de l’Intérieur.** Les messages et décisions du portail officiel font référence. L’application ne dépose pas de demande et ne garantit aucun délai administratif.
 
-Version disponible : **1.4.0 · Android 10 et suivants · Français, English, العربية**. [Télécharger l’APK signée](https://github.com/dat00udev-sys/mon-parcours-anef-distribution/releases/download/v1.4.0/MonParcours-1.4.0.apk). Aucun compte GitHub nécessaire.
+Version disponible : **1.5.0 · Android 10 et suivants · Français, English, العربية**. [Télécharger l’APK signée](https://github.com/dat00udev-sys/mon-parcours-anef-distribution/releases/download/v1.5.0/MonParcours-1.5.0.apk). Aucun compte GitHub nécessaire.
 
 [Installer l’application](INSTALLATION.md) · [Guide d’utilisation](UTILISATION.md) · [Questions fréquentes](FAQ.md) · [Confidentialité](CONFIDENTIALITE.md) · [Nouveautés](CHANGELOG.md)
 
@@ -15,7 +15,7 @@ Version disponible : **1.4.0 · Android 10 et suivants · Français, English, ا
 | Écran | À quoi il sert |
 |---|---|
 | Accueil | Votre suivi : dernière vérification, l’action utile du moment, tous vos dossiers (les terminés repliés) et la prochaine échéance. |
-| Fiche d’un dossier (depuis l’accueil) | Trois parties : Résumé, Parcours (étapes et dates avec leur source) et Documents. |
+| Fiche d’un dossier (depuis l’accueil) | Une seule page : le parcours complet (chaque étape avec sa date, sa source et sa durée), les messages et documents, les délais. |
 | Messages | Rechercher et lire les messages ANEF ; télécharger les pièces jointes à la demande. |
 | Profil | Consulter les informations et titres récupérés depuis ANEF. |
 | Mes rappels (depuis l’accueil) | Rendez-vous connus, rappels locaux et dates repérées dans les messages, à confirmer. |
@@ -37,6 +37,6 @@ Les APK signées sont disponibles dans [Releases](https://github.com/dat00udev-s
 
 Consultez [la FAQ](FAQ.md) et l’aide de l’application. Pour signaler un problème dans les issues, indiquez la version de l’app, la version Android et les étapes qui reproduisent le problème. Ne joignez aucun mot de passe, numéro de dossier, document ou capture personnelle.
 
-**English:** An independent, free Android app for understanding and following information available in your ANEF account. Android 10+, French, English and Arabic. Version 1.4.0 is available for public download.
+**English:** An independent, free Android app for understanding and following information available in your ANEF account. Android 10+, French, English and Arabic. Version 1.5.0 is available for public download.
 
-**العربية:** تطبيق أندرويد مستقل ومجاني لفهم ومتابعة المعلومات المتاحة في حساب ANEF. يدعم أندرويد 10 فما فوق والفرنسية والإنجليزية والعربية. الإصدار 1.4.0 متاح للتنزيل.
+**العربية:** تطبيق أندرويد مستقل ومجاني لفهم ومتابعة المعلومات المتاحة في حساب ANEF. يدعم أندرويد 10 فما فوق والفرنسية والإنجليزية والعربية. الإصدار 1.5.0 متاح للتنزيل.
