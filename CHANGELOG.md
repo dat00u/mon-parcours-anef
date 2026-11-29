@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 1.6.0 — nouvelle adresse et nouvelle signature
+
+- **Nouvelle adresse :** Mon Parcours est publié sur [dat00u.github.io/mon-parcours-anef](https://dat00u.github.io/mon-parcours-anef).
+- **Nouvelle signature :** cette version ne s’installe pas par-dessus la 1.5.0 ou une version plus ancienne. Une seule fois : exportez votre récapitulatif (PDF) dans l’ancienne application, désinstallez-la, puis installez la 1.6.0 et reconnectez votre compte.
+- Les versions suivantes s’installeront de nouveau par-dessus, sans rien perdre.
+
 ## 1.5.0 — 4 novembre 2026
 
 Nouvelle présentation, plus simple et plus claire, avec chaque information à un seul endroit.

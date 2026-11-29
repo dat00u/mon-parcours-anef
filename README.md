@@ -6,7 +6,9 @@ Une application Android gratuite et sans publicité pour retrouver les informati
 
 **Application indépendante, sans affiliation au ministère de l’Intérieur.** Les messages et décisions du portail officiel font référence. L’application ne dépose pas de demande et ne garantit aucun délai administratif.
 
-Version disponible : **1.5.0 · Android 10 et suivants · Français, English, العربية**. [Télécharger l’APK signée](https://github.com/dat00udev-sys/mon-parcours-anef-distribution/releases/download/v1.5.0/MonParcours-1.5.0.apk). Aucun compte GitHub nécessaire.
+Version disponible : **1.6.0 · Android 10 et suivants · Français, English, العربية**. [Télécharger l’APK signée](https://github.com/dat00u/mon-parcours-anef/releases/download/v1.6.0/MonParcours-1.6.0.apk). Aucun compte GitHub nécessaire.
+
+**Vous aviez une version 1.5.0 ou plus ancienne ?** La version 1.6.0 est signée avec une nouvelle clé : Android refuse de l’installer par-dessus. Une seule fois : dans l’ancienne application, exportez votre récapitulatif (PDF) pour garder vos informations, désinstallez-la, puis installez la 1.6.0 et reconnectez votre compte.
 
 [Installer l’application](INSTALLATION.md) · [Guide d’utilisation](UTILISATION.md) · [Questions fréquentes](FAQ.md) · [Confidentialité](CONFIDENTIALITE.md) · [Nouveautés](CHANGELOG.md)
 
@@ -31,12 +33,12 @@ Le suivi ANEF et la vérification des versions nécessitent une connexion. Les i
 
 ## Télécharger et mettre à jour
 
-Les APK signées sont disponibles dans [Releases](https://github.com/dat00udev-sys/mon-parcours-anef-distribution/releases). Installez une mise à jour **sans désinstaller** l’application. Le fichier d’annonce est signé et ne contient aucun identifiant ANEF. La migration Google Play est prévue mais n’est pas encore disponible.
+Les APK signées sont disponibles dans [Releases](https://github.com/dat00u/mon-parcours-anef/releases). Installez une mise à jour **sans désinstaller** l’application. Le fichier d’annonce est signé et ne contient aucun identifiant ANEF. La migration Google Play est prévue mais n’est pas encore disponible.
 
 ## Besoin d’aide ?
 
 Consultez [la FAQ](FAQ.md) et l’aide de l’application. Pour signaler un problème dans les issues, indiquez la version de l’app, la version Android et les étapes qui reproduisent le problème. Ne joignez aucun mot de passe, numéro de dossier, document ou capture personnelle.
 
-**English:** An independent, free Android app for understanding and following information available in your ANEF account. Android 10+, French, English and Arabic. Version 1.5.0 is available for public download.
+**English:** An independent, free Android app for understanding and following information available in your ANEF account. Android 10+, French, English and Arabic. Version 1.6.0 is available for public download.
 
-**العربية:** تطبيق أندرويد مستقل ومجاني لفهم ومتابعة المعلومات المتاحة في حساب ANEF. يدعم أندرويد 10 فما فوق والفرنسية والإنجليزية والعربية. الإصدار 1.5.0 متاح للتنزيل.
+**العربية:** تطبيق أندرويد مستقل ومجاني لفهم ومتابعة المعلومات المتاحة في حساب ANEF. يدعم أندرويد 10 فما فوق والفرنسية والإنجليزية والعربية. الإصدار 1.6.0 متاح للتنزيل.
