@@ -8,10 +8,11 @@ Une fois connecté, actualisez les informations. Une rubrique peut être vide ou
 
 ## Retrouver vos informations
 
-- **Accueil** : suivi, nouveautés et actions utiles, puis **Mes dossiers** : tous vos dossiers en cours, les terminés repliés en dessous. Vérifiez la date de dernière récupération.
-- **Fiche d’un dossier** (touchez-le sur l’accueil) : une seule page avec le parcours complet (touchez une étape pour ses détails), les messages et documents, les délais et les informations du dossier. Chaque date indique sa source : la date de détection par l’app est distincte d’une date administrative.
-- **Messages** : recherchez ou filtrez, ouvrez le message pour voir ses dates, sa pièce jointe et son dossier, puis téléchargez une pièce si vous en avez besoin. Seuls les messages déjà récupérés et documents téléchargés sont disponibles hors connexion.
-- **Mes rappels** (depuis l’accueil) : vérifiez toute date détectée dans un message, puis choisissez ou modifiez vos rappels. Les rappels locaux ne modifient pas un rendez-vous officiel.
+- **Accueil** : vos démarches en cours. Pour chacune : la date de la dernière mise à jour (et d’où elle vient), le temps passé sur l’étape, la requête ANEF en attente (son code tel qu’ANEF l’envoie, avec ce qu’il veut dire) et les étapes autour. Le prochain rendez-vous s’affiche en haut s’il y en a un. Vérifiez la date de dernière récupération.
+- **Dossiers** : tous vos dossiers, en cours ou terminés, avec le nombre de messages et documents et les messages non lus. « Tous les messages et documents » ouvre la liste complète : recherchez ou filtrez.
+- **Fiche d’un dossier** (touchez-le sur l’accueil ou dans Dossiers) : une seule page avec le parcours complet (touchez une étape pour ses détails), chaque message rangé sous son étape, les rappels du dossier, les délais et les informations du dossier. Chaque date indique sa source : la date de détection par l’app est distincte d’une date administrative.
+- **Un message** : ouvrez-le pour voir ses dates, sa pièce jointe et son dossier, puis téléchargez une pièce si vous en avez besoin. Seuls les messages déjà récupérés et documents téléchargés sont disponibles hors connexion.
+- **Mes rappels** (depuis un dossier) : vérifiez toute date détectée dans un message, puis choisissez ou modifiez vos rappels et le dossier concerné. Les rappels locaux ne modifient pas un rendez-vous officiel.
 - **Profil** : informations et titres reçus d’ANEF. Pour corriger une information administrative, utilisez le portail officiel ; une modification locale ne corrige pas ANEF.
 
 ## Choisir votre rythme

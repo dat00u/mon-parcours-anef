@@ -1,5 +1,13 @@
 # Nouveautés
 
+## 1.7.0 — nouvelle présentation : démarches en cours et dossiers
+
+- **Accueil « Démarches en cours » :** seulement les démarches en cours. Pour chacune : la date de la dernière mise à jour (et d’où elle vient : ANEF, un message ou l’appli), depuis quand elle est sur son étape, la requête ANEF telle qu’ANEF l’envoie (son code, avec ce qu’il veut dire), puis l’étape précédente, l’étape en cours et la suivante.
+- **Prochain événement en haut de l’accueil**, seulement s’il y en a un (entretien, rappel).
+- **Nouvel onglet « Dossiers »** à la place de « Messages » : chaque dossier, en cours ou terminé, avec ses messages et documents. Dans un dossier, chaque message est rangé sous l’étape qu’il concerne. La liste complète des messages et documents, avec la recherche, reste accessible.
+- **Rappels par dossier :** un rappel peut être rattaché à un dossier et s’affiche dans ce dossier.
+- **Nouveau style :** fond crème, vert profond et terre cuite, titres plus lisibles ; thème sombre revu.
+
 ## 1.6.0 — nouvelle adresse et nouvelle signature
 
 - **Nouvelle adresse :** Mon Parcours est publié sur [dat00u.github.io/mon-parcours-anef](https://dat00u.github.io/mon-parcours-anef).
